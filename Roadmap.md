@@ -1,0 +1,23 @@
+## 0.3.0
+- i18n
+- upscaling
+- postcss
+- all sizes preview mode
+
+## 0.4.0
+- more place where plugin inserts it's links (& improve logic: performance, best practices)
+- release to wordpress.org (readme.txt, screenshot, etc...)
+
+## 0.5.0
+- editor page UI settings
+    - Simple/Advanced mode
+    - etc
+- global plugin settings
+- react-js for UI
+
+## 0.6.0
+- iframe mode
+- display "ghost" sizes (that have record in meta, but dont have size info in wp/php global state)
+
+## 0.7.0
+- ...
