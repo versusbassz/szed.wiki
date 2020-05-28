@@ -1,1 +1,1 @@
-[Roadmap](/)
+Welcome to szed Wiki!
