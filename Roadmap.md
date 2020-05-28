@@ -6,7 +6,6 @@
 
 ## 0.4.0
 - more place where plugin inserts it's links (& improve logic: performance, best practices)
-- release to wordpress.org (readme.txt, screenshot, etc...)
 - code style (phpcs(PSR), eslint, smth for css) 
 
 ## 0.5.0
@@ -16,9 +15,10 @@
 - global plugin settings
 - react-js for UI
 - unit/integration/acceptance tests
-- travisCI
 
 ## 0.6.0
 - iframe mode
 - display "ghost" sizes (that have record in meta, but dont have size info in wp/php global state)
 - deleting sizes
+- release to wordpress.org (readme.txt, screenshot, etc...)
+- travisCI
