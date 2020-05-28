@@ -14,10 +14,10 @@
     - etc
 - global plugin settings
 - react-js for UI
+- unit/integration/acceptance tests
+- travisCI
 
 ## 0.6.0
 - iframe mode
 - display "ghost" sizes (that have record in meta, but dont have size info in wp/php global state)
-
-## 0.7.0
-- unit/integration/acceptance tests
+- deleting sizes
