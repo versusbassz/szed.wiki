@@ -6,6 +6,8 @@
 
 ## 0.4.0
 - more place where plugin inserts it's links (& improve logic: performance, best practices)
+- extended compatibility with crop like [left, center]
+- editor page UI v3
 - code style (phpcs(PSR), eslint, smth for css) 
 
 ## 0.5.0
