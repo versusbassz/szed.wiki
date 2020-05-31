@@ -2,7 +2,7 @@
 - i18n
 - upscaling
 - all sizes preview mode
-- postcss
+- postcss + browserlist
 
 ## 0.4.0
 - more place where plugin inserts it's links (& improve logic: performance, best practices)
