@@ -8,7 +8,7 @@
 - more place where plugin inserts it's links (& improve logic: performance, best practices)
 - extended compatibility with crop like [left, center]
 - editor page UI v3
-- code style (phpcs(PSR), eslint, smth for css) 
+- code style (phpcs(PSR), eslint, stylelint) 
 
 ## 0.5.0
 - editor page UI settings
