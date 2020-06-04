@@ -1,23 +1,23 @@
 ## 0.3.0
-- i18n
-- upscaling
-- all sizes preview mode
-- postcss + browserslist
+- [ui] all sizes preview mode
+- [dev] i18n
+- [dev] postcss + browserslist
+- [dev] code style (phpcs(PSR), eslint, stylelint)
+- [dev] husky
 
 ## 0.4.0
-- more place where plugin inserts it's links (& improve logic: performance, best practices)
-- extended compatibility with crop like [left, center]
-- editor page UI v3
-- code style (phpcs(PSR), eslint, stylelint)
-- husky
+- [ui] more place where plugin inserts it's links (& improve logic: performance, best practices)
+- [core] upscaling
+- [core] extended compatibility with crop like [left, center]
+- [ui] editor page UI v3
 
 ## 0.5.0
-- editor page UI settings
+- [ui] editor page UI settings
     - Simple/Advanced mode
     - etc
-- global plugin settings
-- react-js for UI
-- unit/integration/acceptance tests
+- [ui] global plugin settings
+- [dev] react-js for UI
+- [dev] unit/integration/acceptance tests
 
 ## 0.6.0
 - iframe mode
