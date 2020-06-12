@@ -1,7 +1,7 @@
 ## 0.3.0
 - [ui] all sizes preview mode
 - [dev] i18n
-- [dev] postcss + browserslist
+- [dev] scss + postcss + browserslist
 - [dev] code style (phpcs(PSR), eslint, stylelint)
 - [dev] husky
 
